@@ -297,3 +297,10 @@ html:not(.js) .info { display: none; }
   .art-grid i { transform: none; } .art-grid i.hot { opacity: .9; } .art-grid i.warm { opacity: .22; }
   .art-bars i { transform: scaleY(var(--h)); } .art-lines i { transform: none; } .art-trace i { transform: rotate(var(--r)) scaleX(1); }
 }
+
+/* Social links with small brand icons (top bar and mobile contact panel) */
+.socials { display: flex; flex-wrap: wrap; column-gap: 14px; row-gap: 2px; }
+a.social { display: inline-flex; align-items: center; gap: 5px; text-decoration: none; }
+a.social span { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+a.social:hover span { text-decoration-color: transparent; }
+a.social .icon { width: 11px; height: 11px; flex: none; fill: currentColor; }
