@@ -1,67 +1,345 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><meta><title>Resek&#039;s Kingdom</title><link rel="manifest" href="/manifest.json"><meta name="application-name" content="Resek&#039;s Kingdom"><meta name="msapplication-TileImage" content="/img/favicon.jpg"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Resek&#039;s Kingdom"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="description" content="生活是一个大型试验场，不要拘泥于局部最优解"><meta property="og:type" content="blog"><meta property="og:title" content="Resek&#039;s Kingdom"><meta property="og:url" content="https://resek4.github.io/"><meta property="og:site_name" content="Resek&#039;s Kingdom"><meta property="og:description" content="生活是一个大型试验场，不要拘泥于局部最优解"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://resek4.github.io/img/og_image.png"><meta property="article:author" content="Resek4"><meta property="twitter:card" content="summary"><meta property="twitter:image" content="/img/og_image.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://resek4.github.io"},"headline":"Resek's Kingdom","image":["https://resek4.github.io/img/og_image.png"],"author":{"@type":"Person","name":"Resek4"},"publisher":{"@type":"Organization","name":"Resek's Kingdom","logo":{"@type":"ImageObject","url":"https://resek4.github.io/img/logo.jpg"}},"description":"生活是一个大型试验场，不要拘泥于局部最优解"}</script><link rel="alternate" href="https://resek4.github.io/atom.xml" title="Resek&#039;s Kingdom" type="application/atom+xml"><link rel="icon" href="/img/favicon.jpg"><link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.2/css/all.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@9.12.0/styles/xt256.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;600&amp;family=Roboto+Mono"><link rel="stylesheet" href="/css/cyberpunk.css"><style>body>.footer,body>.navbar,body>.section{opacity:0}</style><!--!--><!--!--><!--!--><!--!--><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3.1.1/build/cookieconsent.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@1.10.0/dist/css/lightgallery.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/justifiedGallery@3.8.1/dist/css/justifiedGallery.min.css"><!--!--><!--!--><style>.pace{-webkit-pointer-events:none;pointer-events:none;-webkit-user-select:none;-moz-user-select:none;user-select:none}.pace-inactive{display:none}.pace .pace-progress{background:#3273dc;position:fixed;z-index:2000;top:0;right:100%;width:100%;height:2px}</style><script src="https://cdn.jsdelivr.net/npm/pace-js@1.2.4/pace.min.js"></script><!--!--><!--!--><meta name="generator" content="Hexo 6.2.0"></head><body class="is-3-column"><nav class="navbar navbar-main"><div class="container"><div class="navbar-brand justify-content-center"><a class="navbar-item navbar-logo" href="/"><img src="/img/logo.jpg" alt="Resek&#039;s Kingdom" height="28"></a></div><div class="navbar-menu"><div class="navbar-start"><a class="navbar-item is-active" href="/">Home</a><a class="navbar-item" href="/archives">Archives</a><a class="navbar-item" href="/categories">Categories</a><a class="navbar-item" href="/tags">Tags</a></div><div class="navbar-end"><a class="navbar-item" target="_blank" rel="noopener" title="Download on GitHub" href="https://github.com/Resek4/resek4.github.io"><i class="fab fa-github"></i></a><a class="navbar-item search" title="Search" href="javascript:;"><i class="fas fa-search"></i></a></div></div></div></nav><section class="section"><div class="container"><div class="columns"><div class="column order-2 column-main is-8-tablet is-8-desktop is-6-widescreen"><div class="card"><article class="card-content article" role="article"><div class="article-meta is-size-7 is-uppercase level is-mobile"><div class="level-left"><span class="level-item">Posted&nbsp;<time dateTime="2023-03-30T23:02:00.000Z" title="3/31/2023, 7:02:00 AM">2023-03-31</time></span><span class="level-item">Updated&nbsp;<time dateTime="2023-03-31T06:09:54.800Z" title="3/31/2023, 2:09:54 PM">2023-03-31</time></span><span class="level-item"><a class="link-muted" href="/categories/HackStyle/">HackStyle</a></span><span class="level-item">16 minutes read (About 2334 words)</span></div></div><h1 class="title is-3 is-size-4-mobile"><a class="link-muted" href="/2023/03/31/SD-prompting/">元素法师的修习日志-SD/NovelAI Prompt写法总览</a></h1><div class="content"><h1 id="总览"><a href="#总览" class="headerlink" title="总览"></a>总览</h1><p><img src="https://imgbasement-1258658376.cos.ap-beijing.myqcloud.com/20230331075834.png" alt="image.png"></p>
-<blockquote>
-<p>平时写tag超过150就会心慌了，之前的极限是不超过250。<br>这次元素堆的有点多，堆tag超过400了，也顺便试试看哪些有冲突。目前完整按照我设想的出图率在5%，良品率在20%左右。<br>其他大部分都是背景设定(虽然效果也不错)。<br>减少一些元素描述会增加出图稳定性(或者你也可以当成词条包来看待 </p>
-</blockquote></div><a class="article-more button is-small is-size-7" href="/2023/03/31/SD-prompting/#more">Read more</a></article></div><div class="card"><article class="card-content article" role="article"><div class="article-meta is-size-7 is-uppercase level is-mobile"><div class="level-left"><span class="level-item">Posted&nbsp;<time dateTime="2023-01-09T16:00:00.000Z" title="1/10/2023, 12:00:00 AM">2023-01-10</time></span><span class="level-item">Updated&nbsp;<time dateTime="2023-03-22T15:22:47.340Z" title="3/22/2023, 11:22:47 PM">2023-03-22</time></span><span class="level-item"><a class="link-muted" href="/categories/TechLearning/">TechLearning</a></span><span class="level-item">6 minutes read (About 875 words)</span></div></div><h1 class="title is-3 is-size-4-mobile"><a class="link-muted" href="/2023/01/10/Git/">GIT:A boon for open-source developers who need to collaborate on code.</a></h1><div class="content"><h1 id="Local-Git-Config"><a href="#Local-Git-Config" class="headerlink" title="Local Git Config"></a>Local Git Config</h1><h2 id="Create-the-Encrypted-connection"><a href="#Create-the-Encrypted-connection" class="headerlink" title="Create the Encrypted connection"></a>Create the Encrypted connection</h2><ul>
-<li>Generate the SSH key<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">ssh-keygen -t rsa -C <span class="string">&quot;[Email on Github]&quot;</span></span><br></pre></td></tr></table></figure></li>
-<li>Put the <em><strong>public key</strong></em>(<code>.pub</code>) to the GitHub settings</li>
-<li>Verify the connection’s available</li>
-</ul>
-<h2 id="Initial-the-Git-configuration"><a href="#Initial-the-Git-configuration" class="headerlink" title="Initial the Git configuration"></a>Initial the Git configuration</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git config --global user.name  <span class="string">&quot;name&quot;</span> //你的GitHub登陆名</span><br><span class="line">git config --global user.email <span class="string">&quot;123@126.com&quot;</span> //你的GitHub注册邮箱</span><br></pre></td></tr></table></figure></div><a class="article-more button is-small is-size-7" href="/2023/01/10/Git/#more">Read more</a></article></div><div class="card"><article class="card-content article" role="article"><div class="article-meta is-size-7 is-uppercase level is-mobile"><div class="level-left"><span class="level-item">Posted&nbsp;<time dateTime="2022-12-30T16:00:00.000Z" title="12/31/2022, 12:00:00 AM">2022-12-31</time></span><span class="level-item">Updated&nbsp;<time dateTime="2023-03-22T15:21:17.707Z" title="3/22/2023, 11:21:17 PM">2023-03-22</time></span><span class="level-item"><a class="link-muted" href="/categories/Toolkit/">Toolkit</a></span><span class="level-item">2 minutes read (About 311 words)</span></div></div><h1 class="title is-3 is-size-4-mobile"><a class="link-muted" href="/2022/12/31/fzf/">fzf(Fuzzy File Finder) enhances the efficiency and convenience of your command-line workflow.</a></h1><div class="content"><h1 id="Installation-of-fzf"><a href="#Installation-of-fzf" class="headerlink" title="Installation of fzf"></a>Installation of fzf</h1><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># Install the fzf itself by Homebrew</span></span><br><span class="line">brew install fzf</span><br><span class="line"></span><br><span class="line"><span class="comment"># Install the auto-completion and the key bindings</span></span><br><span class="line"><span class="comment"># Add the .fzf.zsh which contains the configuration of these downloaded files to the .bashrc and the .zshrc</span></span><br><span class="line">$(brew --prefix)/opt/fzf/install</span><br></pre></td></tr></table></figure>
-<p><img src="https://imgbasement-1258658376.cos.ap-beijing.myqcloud.com/20221231034712.png" alt="image.png"></p></div><a class="article-more button is-small is-size-7" href="/2022/12/31/fzf/#more">Read more</a></article></div><div class="card"><article class="card-content article" role="article"><div class="article-meta is-size-7 is-uppercase level is-mobile"><div class="level-left"><span class="level-item">Posted&nbsp;<time dateTime="2022-12-08T16:00:00.000Z" title="12/9/2022, 12:00:00 AM">2022-12-09</time></span><span class="level-item">Updated&nbsp;<time dateTime="2023-02-26T05:25:33.791Z" title="2/26/2023, 1:25:33 PM">2023-02-26</time></span><span class="level-item"><a class="link-muted" href="/categories/HackStyle/">HackStyle</a></span><span class="level-item">6 minutes read (About 829 words)</span></div></div><h1 class="title is-3 is-size-4-mobile"><a class="link-muted" href="/2022/12/09/%E6%A0%91%E8%8E%93%E6%B4%BE%E6%90%AD%E5%BB%BA%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2/">使用 Raspberry Pi 搭建 Kodi 家庭影院</a></h1><div class="content"><h1 id="下载kodi"><a href="#下载kodi" class="headerlink" title="下载kodi"></a>下载kodi</h1><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install kodi</span><br></pre></td></tr></table></figure>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1a1a1a">
+  <meta name="description" content="Chenchen Zhang — cybersecurity engineer and consultant in London. Security operations, offensive security, SOC builds and security training across banking, energy, aviation and government.">
+  <meta property="og:title" content="Chenchen Zhang — Cybersecurity Engineer & Consultant">
+  <meta property="og:description" content="Security operations, offensive security, SOC builds and security training. 12 featured projects, 3,300+ hours of hands-on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://resek4.github.io/">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Chenchen Zhang — Cybersecurity Engineer &amp; Consultant</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261212g">
+  <script>
+    // Runs before first paint: enables the loader and entrance motion only when JavaScript is available.
+    document.documentElement.classList.add('js');
+    if (sessionStorage.getItem('cz-loaded')) document.documentElement.classList.add('returning');
+  </script>
+  <script src="motion.js?v=20261212g" defer></script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <span class="loader-count" style="--x:0;--y:0">0%</span>
+    <span class="loader-count" style="--x:1;--y:0">0%</span>
+    <span class="loader-count" style="--x:2;--y:0">0%</span>
+    <span class="loader-count" style="--x:0;--y:1">0%</span>
+    <span class="loader-count" style="--x:1;--y:1">0%</span>
+    <span class="loader-count" style="--x:2;--y:1">0%</span>
+    <span class="loader-count" style="--x:0;--y:2">0%</span>
+    <span class="loader-count" style="--x:1;--y:2">0%</span>
+    <span class="loader-count" style="--x:2;--y:2">0%</span>
+  </div>
 
-<h1 id="配置kodi自启动"><a href="#配置kodi自启动" class="headerlink" title="配置kodi自启动"></a>配置kodi自启动</h1><ul>
-<li>配置服务<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo vim /lib/systemd/system/kodi.service</span><br></pre></td></tr></table></figure></li>
-</ul>
-<p>并输入以下内容</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">[Unit]</span><br><span class="line">Description = Kodi Media Center</span><br><span class="line">After = remote-fs.target network-online.target</span><br><span class="line">Wants = network-online.target</span><br><span class="line"></span><br><span class="line">[Service]</span><br><span class="line">Type = simple</span><br><span class="line">ExecStart = /usr/bin/kodi-standalone</span><br><span class="line">Restart = on-abort</span><br><span class="line">RestartSec = 5</span><br><span class="line"></span><br><span class="line">[Install]</span><br><span class="line">WantedBy = multi-user.target</span><br></pre></td></tr></table></figure></div><a class="article-more button is-small is-size-7" href="/2022/12/09/%E6%A0%91%E8%8E%93%E6%B4%BE%E6%90%AD%E5%BB%BA%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2/#more">Read more</a></article></div><div class="card"><article class="card-content article" role="article"><div class="article-meta is-size-7 is-uppercase level is-mobile"><div class="level-left"><span class="level-item">Posted&nbsp;<time dateTime="2022-12-06T16:00:00.000Z" title="12/7/2022, 12:00:00 AM">2022-12-07</time></span><span class="level-item">Updated&nbsp;<time dateTime="2023-01-27T09:00:08.724Z" title="1/27/2023, 5:00:08 PM">2023-01-27</time></span><span class="level-item"><a class="link-muted" href="/categories/HackStyle/">HackStyle</a></span><span class="level-item">3 minutes read (About 483 words)</span></div></div><h1 class="title is-3 is-size-4-mobile"><a class="link-muted" href="/2022/12/07/%E6%A0%91%E8%8E%93%E6%B4%BE%E8%87%AA%E5%BB%BA%E5%9B%BE%E5%BA%8A/">使用 Raspberry Pi 自建 MinIO 图床</a></h1><div class="content"><h1 id="在服务器-x2F-树莓派搭建MinIO"><a href="#在服务器-x2F-树莓派搭建MinIO" class="headerlink" title="在服务器&#x2F;树莓派搭建MinIO"></a>在服务器&#x2F;树莓派搭建MinIO</h1><p>我使用的图床为MinIO，可以使用docker一键搭建<br>其中账号和密码均在其中</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">docker run \</span><br><span class="line">  -p 9000:9000 \</span><br><span class="line">  -p 9001:9001 \</span><br><span class="line">  --name minio1 \</span><br><span class="line">  -v /data/minio/data:/data \</span><br><span class="line">  -v /data/minio/config:/root/.minio \</span><br><span class="line">  -e <span class="string">&quot;MINIO_ROOT_USER=IHCVodsfa23jsksssv12&quot;</span> \</span><br><span class="line">  -e <span class="string">&quot;MINIO_ROOT_PASSWORD=IUH2ioh23xxIid33&quot;</span> \</span><br><span class="line">  -e MINIO_SERVER_URL=http://localhost:9000 \</span><br><span class="line">  quay.io/minio/minio server /data \</span><br><span class="line">  --address <span class="string">&quot;:9000&quot;</span> --console-address <span class="string">&quot;:9001&quot;</span> \</span><br></pre></td></tr></table></figure>
+  <div class="site">
+    <!-- Top information bar -->
+    <header class="topbar">
+      <div class="cell identity reveal" style="--d:0">
+        <h1 class="name">Chenchen Zhang</h1>
+        <p>Cybersecurity – Security Operations &amp; Consulting</p>
+      </div>
+      <div class="cell contact-cell reveal" style="--d:1">
+        <p>For roles &amp; general enquiries</p>
+        <p><a href="mailto:rresek4@gmail.com">rresek4@gmail.com</a></p>
+      </div>
+      <div class="cell contact-cell reveal" style="--d:2">
+        <p><a href="https://www.linkedin.com/in/resek4/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+        <p>London, United Kingdom</p>
+      </div>
+      <p class="clock reveal" style="--d:3"><span class="clock-date">London</span> <span class="clock-time"></span></p>
+      <button class="menu-square" aria-expanded="false" aria-controls="mobile-contact" aria-label="Contact details"></button>
+    </header>
+    <div class="mobile-contact" id="mobile-contact" hidden>
+      <p>For roles &amp; general enquiries</p>
+      <p><a href="mailto:rresek4@gmail.com">rresek4@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/resek4/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · London, UK</p>
+      <p class="clock-mobile"></p>
+    </div>
 
-<p>设置启动docker便自启动容器</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">docker update --restart=always minio1</span><br></pre></td></tr></table></figure></div><a class="article-more button is-small is-size-7" href="/2022/12/07/%E6%A0%91%E8%8E%93%E6%B4%BE%E8%87%AA%E5%BB%BA%E5%9B%BE%E5%BA%8A/#more">Read more</a></article></div><div class="card"><article class="card-content article" role="article"><div class="article-meta is-size-7 is-uppercase level is-mobile"><div class="level-left"><span class="level-item">Posted&nbsp;<time dateTime="2022-10-25T17:52:00.000Z" title="10/26/2022, 1:52:00 AM">2022-10-26</time></span><span class="level-item">Updated&nbsp;<time dateTime="2023-01-26T17:47:46.316Z" title="1/27/2023, 1:47:46 AM">2023-01-27</time></span><span class="level-item"><a class="link-muted" href="/categories/Toolkit/">Toolkit</a></span><span class="level-item">7 minutes read (About 983 words)</span></div></div><h1 class="title is-3 is-size-4-mobile"><a class="link-muted" href="/2022/10/26/Arch%20Linux%20%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B/">Arch Linux 全流程安装纪实</a></h1><div class="content"><h1 id="Tips"><a href="#Tips" class="headerlink" title="Tips:"></a>Tips:</h1><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line">chsh -s /bin/zsh</span><br><span class="line">rdesktop 192.144.238.188 -u administrator -p 0Xiao4Sheng2Ye6</span><br><span class="line">prime-run vboxmanage startvm <span class="string">&quot;Win10&quot;</span> --<span class="built_in">type</span> gui</span><br><span class="line">archlinux-java status</span><br><span class="line">proxychains systemsettings5</span><br><span class="line">radeontop</span><br><span class="line">nvidia-smi</span><br><span class="line">lspci | grep -E <span class="string">&#x27;VGA|3D&#x27;</span></span><br><span class="line">HTTP_PROXY=127.0.0.1:1089</span><br><span class="line">HTTPS_PROXY=127.0.0.1:1089</span><br><span class="line">sudo balooctl <span class="built_in">disable</span></span><br><span class="line"></span><br><span class="line">ctrl+z</span><br><span class="line"><span class="comment"># 将当前进程放到后台挂起</span></span><br><span class="line"><span class="built_in">bg</span></span><br><span class="line"><span class="comment"># 将挂起进程放到后台执行</span></span><br><span class="line"><span class="built_in">fg</span> </span><br><span class="line"><span class="comment">#将后台执行进程放到前台执行</span></span><br></pre></td></tr></table></figure>
+    <!-- Highlights rail -->
+    <section class="rail" aria-label="Highlights">
+      <div class="rail-track">
+        <a class="card reveal" style="--d:2" href="#p1" data-jump="0">
+          <span class="card-title">Currently</span>
+          <span class="card-text">Security Operations Lead for an international bank’s London branch — security operations, asset discovery, Wi-Fi and Active Directory testing.</span>
+          <span class="card-foot">2026.09 – Present</span>
+        </a>
+        <a class="card reveal" style="--d:3" href="#p1" data-jump="0">
+          <span class="card-title">12 featured projects</span>
+          <span class="card-text">Delivered across banking, energy, aviation, government and AI enablement in the UK, UAE and China.</span>
+          <span class="card-foot">2021 – 2026</span>
+        </a>
+        <a class="card reveal" style="--d:4" href="#p9" data-jump="8">
+          <span class="card-title">3,300+ hours hands-on</span>
+          <span class="card-text">800+ hours of penetration testing and red teaming, 1,000+ hours of SOC work and 1,500+ hours of security operations.</span>
+          <span class="card-foot">2021 – 2024</span>
+        </a>
+        <a class="card reveal" style="--d:5" href="#p9" data-jump="8">
+          <span class="card-title">RMB 5M+ revenue</span>
+          <span class="card-text">Collected project revenue I contributed to as co-founder, including RMB 2M+ from the cyber range product I designed.</span>
+          <span class="card-foot">2021 – 2023</span>
+        </a>
+      </div>
+    </section>
 
-<p><a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/138951848">2021 Archlinux双系统安装教程（超详细） - 知乎</a><br><a target="_blank" rel="noopener" href="https://www.viseator.com/2017/05/17/arch_install/">以官方Wiki的方式安装ArchLinux | viseator’s blog</a></p></div><a class="article-more button is-small is-size-7" href="/2022/10/26/Arch%20Linux%20%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B/#more">Read more</a></article></div><nav class="pagination" role="navigation" aria-label="pagination"><div class="pagination-previous is-invisible is-hidden-mobile"><a href="/page/0/">Previous</a></div><div class="pagination-next"><a href="/page/2/">Next</a></div><ul class="pagination-list is-hidden-mobile"><li><a class="pagination-link is-current" href="/">1</a></li><li><a class="pagination-link" href="/page/2/">2</a></li><li><span class="pagination-ellipsis">&hellip;</span></li><li><a class="pagination-link" href="/page/6/">6</a></li></ul></nav></div><div class="column column-left is-4-tablet is-4-desktop is-3-widescreen  order-1"><div class="card widget" data-type="profile"><div class="card-content"><nav class="level"><div class="level-item has-text-centered flex-shrink-1"><div><figure class="image is-128x128 mx-auto mb-2"><img class="avatar" src="/img/avatar.jpg" alt="Resek4"></figure><p class="title is-size-4 is-block" style="line-height:inherit;">Resek4</p><p class="is-size-6 is-block">对黑客创意上下求索</p><p class="is-size-6 is-flex justify-content-center"><i class="fas fa-map-marker-alt mr-1"></i><span>NightCity</span></p></div></div></nav><nav class="level is-mobile"><div class="level-item has-text-centered is-marginless"><div><p class="heading">Posts</p><a href="/archives"><p class="title">31</p></a></div></div><div class="level-item has-text-centered is-marginless"><div><p class="heading">Categories</p><a href="/categories"><p class="title">4</p></a></div></div><div class="level-item has-text-centered is-marginless"><div><p class="heading">Tags</p><a href="/tags"><p class="title">0</p></a></div></div></nav><div class="level"><a class="level-item button is-primary is-rounded" href="https://github.com/Resek4" target="_blank" rel="noopener">Follow</a></div><div class="level is-mobile is-multiline"><a class="level-item button is-transparent is-marginless" target="_blank" rel="noopener" title="Github" href="https://github.com/Resek4"><i class="fab fa-github"></i></a><a class="level-item button is-transparent is-marginless" target="_blank" rel="noopener" title="Twitter" href="https://twitter.com/Resek_4"><i class="fab fa-twitter"></i></a><a class="level-item button is-transparent is-marginless" target="_blank" rel="noopener" title="RSS" href="https://resek4.github.io/atom.xml"><i class="fas fa-rss"></i></a></div></div></div><div class="card widget" data-type="archives"><div class="card-content"><div class="menu"><h3 class="menu-label">Archives</h3><ul class="menu-list"><li><a class="level is-mobile" href="/archives/2023/03/"><span class="level-start"><span class="level-item">March 2023</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2023/01/"><span class="level-start"><span class="level-item">January 2023</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2022/12/"><span class="level-start"><span class="level-item">December 2022</span></span><span class="level-end"><span class="level-item tag">3</span></span></a></li><li><a class="level is-mobile" href="/archives/2022/10/"><span class="level-start"><span class="level-item">October 2022</span></span><span class="level-end"><span class="level-item tag">3</span></span></a></li><li><a class="level is-mobile" href="/archives/2022/08/"><span class="level-start"><span class="level-item">August 2022</span></span><span class="level-end"><span class="level-item tag">3</span></span></a></li><li><a class="level is-mobile" href="/archives/2022/07/"><span class="level-start"><span class="level-item">July 2022</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2022/06/"><span class="level-start"><span class="level-item">June 2022</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2022/02/"><span class="level-start"><span class="level-item">February 2022</span></span><span class="level-end"><span class="level-item tag">2</span></span></a></li><li><a class="level is-mobile" href="/archives/2021/07/"><span class="level-start"><span class="level-item">July 2021</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2021/06/"><span class="level-start"><span class="level-item">June 2021</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2021/05/"><span class="level-start"><span class="level-item">May 2021</span></span><span class="level-end"><span class="level-item tag">2</span></span></a></li><li><a class="level is-mobile" href="/archives/2021/03/"><span class="level-start"><span class="level-item">March 2021</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2021/02/"><span class="level-start"><span class="level-item">February 2021</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2021/01/"><span class="level-start"><span class="level-item">January 2021</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2020/11/"><span class="level-start"><span class="level-item">November 2020</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2020/09/"><span class="level-start"><span class="level-item">September 2020</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2020/08/"><span class="level-start"><span class="level-item">August 2020</span></span><span class="level-end"><span class="level-item tag">2</span></span></a></li><li><a class="level is-mobile" href="/archives/2020/07/"><span class="level-start"><span class="level-item">July 2020</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2020/05/"><span class="level-start"><span class="level-item">May 2020</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2020/01/"><span class="level-start"><span class="level-item">January 2020</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2019/12/"><span class="level-start"><span class="level-item">December 2019</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li><li><a class="level is-mobile" href="/archives/2019/11/"><span class="level-start"><span class="level-item">November 2019</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li></ul></div></div></div><!--!--><div class="column-right-shadow is-hidden-widescreen is-sticky"></div></div><div class="column column-right is-4-tablet is-4-desktop is-3-widescreen is-hidden-touch is-hidden-desktop-only order-3 is-sticky"><!--!--><div class="card widget" data-type="categories"><div class="card-content"><div class="menu"><h3 class="menu-label">Categories</h3><ul class="menu-list"><li><a class="level is-mobile" href="/categories/HackStyle/"><span class="level-start"><span class="level-item">HackStyle</span></span><span class="level-end"><span class="level-item tag">7</span></span></a></li><li><a class="level is-mobile" href="/categories/Penetration/"><span class="level-start"><span class="level-item">Penetration</span></span><span class="level-end"><span class="level-item tag">14</span></span></a></li><li><a class="level is-mobile" href="/categories/TechLearning/"><span class="level-start"><span class="level-item">TechLearning</span></span><span class="level-end"><span class="level-item tag">7</span></span></a></li><li><a class="level is-mobile" href="/categories/Toolkit/"><span class="level-start"><span class="level-item">Toolkit</span></span><span class="level-end"><span class="level-item tag">3</span></span></a></li></ul></div></div></div><div class="card widget" data-type="recent-posts"><div class="card-content"><h3 class="menu-label">Recents</h3><article class="media"><div class="media-content"><p class="date"><time dateTime="2023-03-30T23:02:00.000Z">2023-03-31</time></p><p class="title"><a href="/2023/03/31/SD-prompting/">元素法师的修习日志-SD/NovelAI Prompt写法总览</a></p><p class="categories"><a href="/categories/HackStyle/">HackStyle</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2023-01-09T16:00:00.000Z">2023-01-10</time></p><p class="title"><a href="/2023/01/10/Git/">GIT:A boon for open-source developers who need to collaborate on code.</a></p><p class="categories"><a href="/categories/TechLearning/">TechLearning</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2022-12-30T16:00:00.000Z">2022-12-31</time></p><p class="title"><a href="/2022/12/31/fzf/">fzf(Fuzzy File Finder) enhances the efficiency and convenience of your command-line workflow.</a></p><p class="categories"><a href="/categories/Toolkit/">Toolkit</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2022-12-08T16:00:00.000Z">2022-12-09</time></p><p class="title"><a href="/2022/12/09/%E6%A0%91%E8%8E%93%E6%B4%BE%E6%90%AD%E5%BB%BA%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2/">使用 Raspberry Pi 搭建 Kodi 家庭影院</a></p><p class="categories"><a href="/categories/HackStyle/">HackStyle</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2022-12-06T16:00:00.000Z">2022-12-07</time></p><p class="title"><a href="/2022/12/07/%E6%A0%91%E8%8E%93%E6%B4%BE%E8%87%AA%E5%BB%BA%E5%9B%BE%E5%BA%8A/">使用 Raspberry Pi 自建 MinIO 图床</a></p><p class="categories"><a href="/categories/HackStyle/">HackStyle</a></p></div></article></div></div></div></div></div></section><footer class="footer"><div class="container"><div class="level"><div class="level-start"><a class="footer-logo is-block mb-2" href="/"><img src="/img/logo.jpg" alt="Resek&#039;s Kingdom" height="28"></a><p class="is-size-7"><span>&copy; 2023 Resek4</span>  Powered by <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> &amp; <a href="https://github.com/ppoffice/hexo-theme-icarus" target="_blank" rel="noopener">Icarus</a></p></div><div class="level-end"><div class="field has-addons"><p class="control"><a class="button is-transparent is-large" target="_blank" rel="noopener" title="Creative Commons" href="https://creativecommons.org/"><i class="fab fa-creative-commons"></i></a></p><p class="control"><a class="button is-transparent is-large" target="_blank" rel="noopener" title="Attribution 4.0 International" href="https://creativecommons.org/licenses/by/4.0/"><i class="fab fa-creative-commons-by"></i></a></p><p class="control"><a class="button is-transparent is-large" target="_blank" rel="noopener" title="Download on GitHub" href="https://github.com/Resek4"><i class="fab fa-github"></i></a></p></div></div></div></div></footer><script src="https://cdn.jsdelivr.net/npm/jquery@3.3.1/dist/jquery.min.js"></script><script src="https://cdn.jsdelivr.net/npm/moment@2.22.2/min/moment-with-locales.min.js"></script><script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.4/dist/clipboard.min.js" defer></script><script>moment.locale("en");</script><script>var IcarusThemeSettings = {
-            article: {
-                highlight: {
-                    clipboard: true,
-                    fold: 'unfolded'
-                }
-            }
-        };</script><script src="/js/column.js"></script><script src="/js/animation.js"></script><a id="back-to-top" title="Back to top" href="javascript:;"><i class="fas fa-chevron-up"></i></a><script src="/js/back_to_top.js" defer></script><!--!--><!--!--><!--!--><script src="https://cdn.jsdelivr.net/npm/cookieconsent@3.1.1/build/cookieconsent.min.js" defer></script><script>window.addEventListener("load", () => {
-      window.cookieconsent.initialise({
-        type: "info",
-        theme: "edgeless",
-        static: false,
-        position: "bottom-left",
-        content: {
-          message: "This website uses cookies to improve your experience.",
-          dismiss: "Got it!",
-          allow: "Allow cookies",
-          deny: "Decline",
-          link: "Learn more",
-          policy: "Cookie Policy",
-          href: "https://www.cookiesandyou.com/",
-        },
-        palette: {
-          popup: {
-            background: "#edeff5",
-            text: "#838391"
-          },
-          button: {
-            background: "#4b81e8"
-          },
-        },
-      });
-    });</script><script src="https://cdn.jsdelivr.net/npm/lightgallery@1.10.0/dist/js/lightgallery.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/justifiedGallery@3.8.1/dist/js/jquery.justifiedGallery.min.js" defer></script><script>window.addEventListener("load", () => {
-            if (typeof $.fn.lightGallery === 'function') {
-                $('.article').lightGallery({ selector: '.gallery-item' });
-            }
-            if (typeof $.fn.justifiedGallery === 'function') {
-                if ($('.justified-gallery > p > .gallery-item').length) {
-                    $('.justified-gallery > p > .gallery-item').unwrap();
-                }
-                $('.justified-gallery').justifiedGallery();
-            }
-        });</script><!--!--><!--!--><!--!--><!--!--><!--!--><script src="/js/main.js" defer></script><div class="searchbox"><div class="searchbox-container"><div class="searchbox-header"><div class="searchbox-input-container"><input class="searchbox-input" type="text" placeholder="Type something..."></div><a class="searchbox-close" href="javascript:;">×</a></div><div class="searchbox-body"></div></div></div><script src="/js/insight.js" defer></script><script>document.addEventListener('DOMContentLoaded', function () {
-            loadInsight({"contentUrl":"/content.json"}, {"hint":"Type something...","untitled":"(Untitled)","posts":"Posts","pages":"Pages","categories":"Categories","tags":"Tags"});
-        });</script></body></html>
+    <!-- Project index -->
+    <nav class="index-row" aria-label="Projects">
+      <button class="info-toggle" aria-expanded="false" aria-controls="project-info">Project Info <span class="info-sign">+</span></button>
+      <div class="index-scroller">
+        <div class="index-list">
+          <button class="index-item is-active" data-target="0" aria-current="true">[1<span class="index-name"> International Bank, London</span>]</button>
+          <button class="index-item" data-target="1">[2<span class="index-name"> SOC Build, Oil &amp; Gas</span>]</button>
+          <button class="index-item" data-target="2">[3<span class="index-name"> AI Enablement</span>]</button>
+          <button class="index-item" data-target="3">[4<span class="index-name"> IR Challenge</span>]</button>
+          <button class="index-item" data-target="4">[5<span class="index-name"> Security Training</span>]</button>
+          <button class="index-item" data-target="5">[6<span class="index-name"> Exercises &amp; Response</span>]</button>
+          <button class="index-item" data-target="6">[7<span class="index-name"> Power Grid Operator</span>]</button>
+          <button class="index-item" data-target="7">[8<span class="index-name"> Airline HQ</span>]</button>
+          <button class="index-item" data-target="8">[9<span class="index-name"> Experience</span>]</button>
+          <button class="index-item" data-target="9">[10<span class="index-name"> Background</span>]</button>
+        </div>
+      </div>
+      <p class="index-hint">Scroll <span aria-hidden="true">→</span></p>
+    </nav>
+
+    <!-- Horizontal gallery -->
+    <main class="stage">
+      <div class="gallery" tabindex="0" aria-label="Projects. Scroll, drag or swipe to explore.">
+        <div class="track">
+
+          <!-- 1 -->
+          <section class="group" id="p1" data-title="International Bank, London – Security Operations" aria-labelledby="t1">
+            <div class="panel poster tone-light">
+              <div class="poster-meta"><span>[1] Banking · London</span><span>2026.09 – Present</span></div>
+              <div class="art art-grid" data-hot="15" data-warm="10" aria-hidden="true"></div>
+              <div class="poster-figure"><p class="figure">15</p><p class="figure-label">Wi-Fi / NAC issues resolved</p></div>
+              <div class="poster-foot"><span>10+ Active Directory findings</span><span>Sep – Nov 2026</span></div>
+            </div>
+            <article class="panel detail">
+              <p class="detail-kicker">Security Operations Lead</p>
+              <h2 id="t1">Security Operations for an International Bank’s London Branch</h2>
+              <p>I lead security operations and asset discovery for the branch, and run Wi-Fi and Active Directory (AD) penetration tests.</p>
+              <p>Between September and November 2026 I resolved 15 Wi-Fi and network access control (NAC) issues and 10+ AD findings, to positive feedback from the client.</p>
+              <ul class="tags"><li>Security operations</li><li>Asset discovery</li><li>Wi-Fi / NAC</li><li>Active Directory</li></ul>
+            </article>
+          </section>
+
+          <!-- 2 -->
+          <section class="group" id="p2" data-title="SOC Build &amp; Operations – Oil &amp; Gas" aria-labelledby="t2">
+            <div class="panel poster tone-dark">
+              <div class="poster-meta"><span>[2] Oil &amp; gas · UAE</span><span>2025.02 – 2025.04</span></div>
+              <div class="art art-rings" aria-hidden="true"></div>
+              <div class="poster-figure"><p class="figure">SOC</p><p class="figure-label">Built and operationalised</p></div>
+              <div class="poster-foot"><span>Follow-on multi-year programme</span><span>Middle East</span></div>
+            </div>
+            <article class="panel detail">
+              <p class="detail-kicker">Project Lead / Senior Security Trainer</p>
+              <h2 id="t2">SOC Build &amp; Operations for a Middle East Oilfield Operator</h2>
+              <p>Built and operationalised a SOC for an international oil and gas operator: defined the target operating model, onboarded log and EDR sources into the SIEM, and built detection use cases, SOAR playbooks and IR runbooks.</p>
+              <p>Delivered hands-on red, blue and purple-team workshops, and established governance (rules of engagement, SLAs) and KPIs (MTTD/MTTR, detection coverage). The work earned strong client feedback and a follow-on multi-year security programme.</p>
+              <p class="detail-note">The relationship began in January 2024, when I delivered attack and defence exercises, awareness sessions and offensive-security workshops to the oilfield’s staff.</p>
+              <ul class="tags"><li>SOC design</li><li>SIEM / EDR</li><li>SOAR</li><li>Incident response</li></ul>
+            </article>
+          </section>
+
+          <!-- 3 -->
+          <section class="group" id="p3" data-title="AI Enablement Training" aria-labelledby="t3">
+            <div class="panel poster tone-grey">
+              <div class="poster-meta"><span>[3] AI enablement · China</span><span>2025.04 – 2025.05</span></div>
+              <div class="art art-bars" aria-hidden="true"><i style="--h:.34"></i><i style="--h:.58"></i><i style="--h:.46"></i><i style="--h:.82"></i><i style="--h:.64"></i></div>
+              <div class="poster-figure"><p class="figure">5</p><p class="figure-label">Industries trained to apply AI</p></div>
+              <div class="poster-foot"><span>Multi-year training contract</span><span>China</span></div>
+            </div>
+            <article class="panel detail">
+              <p class="detail-kicker">Senior AI Trainer</p>
+              <h2 id="t3">AI Enablement Training for an Industrial Park</h2>
+              <p>Trained leaders and managers of local enterprises in healthcare, automotive, energy, education and finance to apply AI in their operations, cutting costs and raising productivity.</p>
+              <p>Secured a multi-year AI training contract from the industrial park, and was named a specially appointed lecturer of an international digital-technology training programme.</p>
+              <ul class="tags"><li>GenAI adoption</li><li>Executive training</li><li>Digital transformation</li></ul>
+            </article>
+          </section>
+
+          <!-- 4 -->
+          <section class="group" id="p4" data-title="Incident Response Challenge" aria-labelledby="t4">
+            <div class="panel poster tone-dark">
+              <div class="poster-meta"><span>[4] Incident response · China</span><span>2024.12 – 2025.01</span></div>
+              <div class="art art-dots" aria-hidden="true"></div>
+              <div class="poster-figure"><p class="figure figure--long">1,200+</p><p class="figure-label">Participants in the first edition</p></div>
+              <div class="poster-foot"><span>Anti-ransomware programme</span><span>Project Lead</span></div>
+            </div>
+            <article class="panel detail">
+              <p class="detail-kicker">Project Lead</p>
+              <h2 id="t4">Incident Response Challenge &amp; Anti-Ransomware Programme</h2>
+              <p>Led the first edition of an industry incident response challenge, which drew 1,200+ participants and wide industry attention.</p>
+              <p>Built an in-house incident response cyber range and a ransomware-response framework, giving the team a playbook for client work.</p>
+              <ul class="tags"><li>Incident response</li><li>Cyber range</li><li>Ransomware readiness</li></ul>
+            </article>
+          </section>
+
+          <!-- 5 -->
+          <section class="group" id="p5" data-title="Security Training – Financial Services" aria-labelledby="t5">
+            <div class="panel poster tone-light">
+              <div class="poster-meta"><span>[5] Training · China</span><span>2024.09</span></div>
+              <div class="art art-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="poster-figure"><p class="figure">80+</p><p class="figure-label">Hours of security-awareness training</p></div>
+              <div class="poster-foot"><span>Renewal &amp; follow-on purchase</span><span>Senior Security Trainer</span></div>
+            </div>
+            <article class="panel detail">
+              <p class="detail-kicker">Senior Security Trainer</p>
+              <h2 id="t5">Security training for financial institutions</h2>
+              <h3>Asset management firm – firm-wide security awareness</h3>
+              <p>Ran firm-wide awareness training with live phishing, ransomware, RFID badge-cloning and wireless-security demonstrations. The hands-on format earned strong client feedback and a renewal.</p>
+              <h3>Major bank branch – MITRE ATT&amp;CK training</h3>
+              <p>Trained the operations team on the MITRE ATT&amp;CK framework — lateral movement, APT techniques, phishing and close-access attacks — with hands-on labs, and supplied SOC playbooks. The client went on to purchase further security services.</p>
+              <ul class="tags"><li>Awareness training</li><li>MITRE ATT&amp;CK</li><li>SOC playbooks</li></ul>
+            </article>
+          </section>
+
+          <!-- 6 -->
+          <section class="group" id="p6" data-title="Attack &amp; Defence Exercises and Incident Response" aria-labelledby="t6">
+            <div class="panel poster tone-dark">
+              <div class="poster-meta"><span>[6] Exercises &amp; response · China</span><span>2024.05 – 2024.08</span></div>
+              <div class="art art-rings art-rings--offset" aria-hidden="true"></div>
+              <div class="poster-figure"><p class="figure figure--long">630,000</p><p class="figure-label">Traffic records analysed in one response</p></div>
+              <div class="poster-foot"><span>0 points conceded · Ranked 1st</span><span>3 engagements</span></div>
+            </div>
+            <article class="panel detail">
+              <p class="detail-kicker">Traffic Analyst · Blue Team Lead · Penetration Tester</p>
+              <h2 id="t6">Exercises and incident response, 2024</h2>
+              <h3>Aero-engine manufacturer – incident response</h3>
+              <p>Responded to compromises scored by the red team in a sector-wide attack and defence exercise. Analysed 630,000 traffic records from multi-vendor threat-detection, WAF and NDR appliances, identified the attack sources and briefed client leadership.</p>
+              <h3>Securities firm – financial-sector exercise</h3>
+              <p>Led blue-team tracing of honeypot-flagged attacker IPs in a short-notice exercise; the client conceded zero points.</p>
+              <h3>Municipal government agency – routine penetration testing</h3>
+              <p>Worked on site through the full vulnerability lifecycle (discovery → triage → remediation → retest), reporting dozens of high- and medium-severity vulnerabilities, and ranked first among competing vendors.</p>
+            </article>
+          </section>
+
+          <!-- 7 -->
+          <section class="group" id="p7" data-title="Power Grid Operator – National Attack and Defence Exercise" aria-labelledby="t7">
+            <div class="panel poster tone-grey">
+              <div class="poster-meta"><span>[7] Energy · China</span><span>2022.06 – 2022.09</span></div>
+              <div class="art art-grid art-grid--dense" data-hot="4" data-warm="999" aria-hidden="true"></div>
+              <div class="poster-figure"><p class="figure figure--long">~10,000</p><p class="figure-label">Endpoints hardened</p></div>
+              <div class="poster-foot"><span>~RMB 1M payments secured</span><span>2022 national exercise</span></div>
+            </div>
+            <article class="panel detail">
+              <p class="detail-kicker">On-site Blue Team Lead &amp; Project Manager</p>
+              <h2 id="t7">Provincial Power Grid Operator – 2022 National Attack and Defence Exercise</h2>
+              <p>Took over as interim lead after the outsourced engagement had reached deadlock. Rebuilt trust between vendor, subcontractor and client, retaining the account and securing a renewal commitment and about RMB 1M in payments.</p>
+              <p>Mapped the architecture, rebuilt the asset inventory and firewall policies from scratch to reduce the attack surface, and hardened business systems with baseline-hardening scripts across about 10,000 endpoints.</p>
+              <p>Ran four social-engineering scenarios (rogue Wi-Fi access point, BadUSB, email and SMS phishing), which identified endpoint risks and personal-data exposure affecting 100+ staff; my defence write-ups helped the client rank highly.</p>
+              <ul class="tags"><li>Stakeholder recovery</li><li>Firewall policy</li><li>Hardening</li><li>Social engineering</li></ul>
+            </article>
+          </section>
+
+          <!-- 8 -->
+          <section class="group" id="p8" data-title="Airline HQ – National Attack and Defence Exercise" aria-labelledby="t8">
+            <div class="panel poster tone-light">
+              <div class="poster-meta"><span>[8] Aviation · China</span><span>2021.04</span></div>
+              <div class="art art-trace" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="poster-figure"><p class="figure">2</p><p class="figure-label">Red-team source servers traced</p></div>
+              <div class="poster-foot"><span>Kill chain rebuilt</span><span>2021 national exercise</span></div>
+            </div>
+            <article class="panel detail">
+              <p class="detail-kicker">Blue Team – Attack Tracing &amp; Response</p>
+              <h2 id="t8">Major Airline HQ – 2021 National Attack and Defence Exercise</h2>
+              <p>Served as the security vendor’s on-site point of contact throughout the exercise, handling attack tracing and response.</p>
+              <p>Traced attacks back to two red-team source servers, preserved the evidence and rebuilt the full kill chain, winning the client bonus points and a letter of thanks.</p>
+              <ul class="tags"><li>Threat hunting</li><li>Attack tracing</li><li>Forensics</li></ul>
+            </article>
+          </section>
+
+          <!-- 9 -->
+          <section class="group" id="p9" data-title="Experience" aria-labelledby="t9">
+            <div class="panel poster tone-dark">
+              <div class="poster-meta"><span>[9] Experience</span><span>2019 – 2024</span></div>
+              <div class="art art-bars art-bars--wide" aria-hidden="true"><i style="--h:.24"></i><i style="--h:.3"></i><i style="--h:.45"></i><i style="--h:.7"></i><i style="--h:.55"></i><i style="--h:.9"></i></div>
+              <div class="poster-figure"><p class="figure figure--long">3,300+</p><p class="figure-label">Hours of hands-on security delivery</p></div>
+              <div class="poster-foot"><span>Offensive · Defensive · Commercial</span><span>3 roles</span></div>
+            </div>
+            <article class="panel detail" aria-labelledby="t9">
+              <p class="detail-kicker">Jun 2023 – May 2024 · China</p>
+              <h2 id="t9">Senior Security Engineer – Offensive &amp; Defensive Security (Team Lead)</h2>
+              <p class="detail-org">Cybersecurity services company</p>
+              <ul class="facts">
+                <li><strong>800+ hours</strong> of penetration testing and red-team engagements for government departments and global enterprises (consumer goods, telecoms, cloud and aerospace), incl. 8+ phishing exercises, 6+ ransomware simulations and 6 physical-security assessments, mapped to MITRE ATT&amp;CK.</li>
+                <li><strong>1,000+ hours</strong> of SOC work as blue-team lead for government bodies and a payment network (2023 National Attack and Defence Exercise); led the response to <strong>4+ major incidents</strong>.</li>
+                <li><strong>80+ hours</strong> of awareness training and <strong>20+</strong> post-engagement briefings.</li>
+              </ul>
+            </article>
+            <article class="panel detail">
+              <p class="detail-kicker">Nov 2021 – Jun 2023 · China</p>
+              <h2>Co-founder &amp; Head of Penetration Testing</h2>
+              <p class="detail-org">Cybersecurity start-up (co-founded)</p>
+              <ul class="facts">
+                <li>Helped secure an <strong>RMB 5.5M</strong> strategic joint-venture investment from a state-owned enterprise and co-led the set-up of a regional branch.</li>
+                <li>Designed the cyber range platform prototype and delivered v1 with engineering in under a month; it won <strong>RMB 2M+ from 6+ deals</strong> and remains the company’s main revenue product.</li>
+                <li><strong>1,500+ hours</strong> of security operations, contributing to <strong>RMB 5M+</strong> in collected project revenue.</li>
+                <li>Led red teams to Second Prize in a 2021 provincial exercise, 2nd place in a regional exercise and <strong>1st</strong> in a multi-vendor competitive penetration test.</li>
+                <li>Personally interviewed <strong>200+</strong> of the 600+ candidates I coordinated, staffing nearly half onto top vendors’ exercise teams.</li>
+              </ul>
+            </article>
+            <article class="panel detail">
+              <p class="detail-kicker">Sep 2019 – Nov 2021 · China</p>
+              <h2>Penetration Tester, later Supervisor (Part-time)</h2>
+              <p class="detail-org">Cybersecurity start-up</p>
+              <ul class="facts">
+                <li>Joined at founding alongside my degree; promoted to supervisor within six months.</li>
+                <li>Delivered hands-on security training at <strong>10+ universities</strong> and promoted the in-house CTF platform, helping close <strong>5+</strong> security-service deals.</li>
+              </ul>
+            </article>
+          </section>
+
+          <!-- 10 -->
+          <section class="group" id="p10" data-title="Background" aria-labelledby="t10">
+            <article class="panel detail tone-paper">
+              <p class="detail-kicker">[10] Education</p>
+              <h2 id="t10">University of Warwick</h2>
+              <p>MSc in e-Business Management (Digital Technology Management &amp; Consultancy) · Merit · 2025 – 2026</p>
+              <p class="detail-note">Dissertation: A Task-Classification Framework for AI Agents to Improve Operational Efficiency in AI Start-ups.</p>
+              <h2>University of Emergency Management</h2>
+              <p>BEng in Cyberspace Security (formerly North China Institute of Science and Technology) · 2019 – 2023</p>
+              <p class="detail-note">Dissertation: Design and Implementation of a Web-based Vulnerability Scanner.</p>
+            </article>
+            <article class="panel detail tone-paper">
+              <p class="detail-kicker">Credentials &amp; skills</p>
+              <h2>CISP-PTE</h2>
+              <p>Certified Information Security Professional – Penetration Testing Engineer (CNITSEC).</p>
+              <ul class="facts">
+                <li><strong>9</strong> CNVD-credited vulnerabilities; 1 software copyright.</li>
+                <li>2020 Wangding Cup – <strong>1st in Hebei Province</strong>, 56th nationally; 2020 Hebei Collegiate Cybersecurity Competition – Second Prize.</li>
+              </ul>
+              <p class="detail-note">Technical discovery &amp; solution design · RFI/RFP · SOC transformation (SIEM/EDR onboarding, use cases, SOAR, IR runbooks) · Incident response · NGFW / WAF / NAC / XDR &amp; Zero Trust · Penetration testing · Active Directory · Python · SQL · GenAI</p>
+            </article>
+            <div class="panel poster tone-dark closing">
+              <div class="poster-meta"><span>Chenchen Zhang</span><span>London, UK</span></div>
+              <div class="poster-figure"><p class="figure figure--text">Let’s talk<span class="dot">.</span></p><p class="figure-label"><a href="mailto:rresek4@gmail.com">rresek4@gmail.com</a> · <a href="https://www.linkedin.com/in/resek4/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p></div>
+              <div class="poster-foot"><span>Mandarin (native) · English (fluent)</span><span>© 2026</span></div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <!-- Project Info overlay: one block per project, the active one is shown -->
+      <aside class="info" id="project-info" aria-hidden="true" inert>
+        <div class="info-block" data-for="0"><p>[1] Security Operations Lead — an international bank’s London branch, since September 2026.</p><p>Security operations and asset discovery for the branch, with Wi-Fi and Active Directory penetration testing. Fifteen Wi-Fi and NAC issues and 10+ AD findings resolved in the first three months.</p></div>
+        <div class="info-block" data-for="1"><p>[2] Project Lead — an oil and gas operator in the UAE, 2025.</p><p>A SOC built from the operating model up: SIEM and EDR onboarding, detection use cases, SOAR playbooks and IR runbooks, governed by SLAs and MTTD/MTTR targets. It led to a multi-year security programme.</p></div>
+        <div class="info-block" data-for="2"><p>[3] Senior AI Trainer — an industrial park in western China, 2025.</p><p>Leaders from five industries learned to put AI to work in their operations. The park signed a multi-year AI training contract.</p></div>
+        <div class="info-block" data-for="3"><p>[4] Project Lead — an industry incident response challenge, 2024–2025.</p><p>The first edition drew 1,200+ participants. Its cyber range and ransomware-response framework became the team’s playbook for client work.</p></div>
+        <div class="info-block" data-for="4"><p>[5] Senior Security Trainer — financial institutions, 2024.</p><p>Hands-on, demonstration-led training that led to a renewal from an asset manager and further security services from a major bank.</p></div>
+        <div class="info-block" data-for="5"><p>[6] Exercises and response — aerospace, securities and government clients, 2024.</p><p>630,000 traffic records analysed to find the attack sources; zero points conceded in a short-notice exercise; first place among competing vendors.</p></div>
+        <div class="info-block" data-for="6"><p>[7] On-site Blue Team Lead — a provincial power grid operator, 2022.</p><p>A deadlocked engagement turned around: trust rebuilt, the account retained, about RMB 1M collected and roughly 10,000 endpoints hardened.</p></div>
+        <div class="info-block" data-for="7"><p>[8] Attack Tracing &amp; Response — a major airline’s headquarters, 2021.</p><p>Attacks traced to two red-team source servers, evidence preserved and the full kill chain rebuilt — bonus points and a letter of thanks for the client.</p></div>
+        <div class="info-block" data-for="8"><p>[9] Experience, 2019–2024.</p><p>Team lead for offensive and defensive security at a cybersecurity services company; co-founder and head of penetration testing at a security start-up, where I helped raise RMB 5.5M and designed its main revenue product.</p></div>
+        <div class="info-block" data-for="9"><p>[10] Background.</p><p>MSc, University of Warwick (Merit). BEng in Cyberspace Security. CISP-PTE, nine CNVD-credited vulnerabilities. Based in London — open to conversations.</p></div>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
